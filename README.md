@@ -32,10 +32,7 @@ The report uses one main table, **Tshirt**, which was loaded from the `dbo.Men+T
 | Discount % | Discount applied to each product |
 
 BRANDS PAGE
-
-
-
-
+<img width="1450" height="722" alt="Brands Page" src="https://github.com/user-attachments/assets/772580ba-d53d-4f36-9bc2-7361a950c1a8" />
 
 DETAILS PAGE
 
