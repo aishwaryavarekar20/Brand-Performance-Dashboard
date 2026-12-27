@@ -1,6 +1,5 @@
 # Brand-Performance-Dashboard
 
-
 ## Description
 
 Azure T-Shirt Sales Analysis is an interactive Power BI dashboard that analyses men's t-shirt sales by brand. It draws its data from an Azure SQL database and shows sales prices, profit margins, discounts, and product variety, so you can see which brands sell well, which earn the best margins, and which offer the most discounts.
@@ -35,8 +34,7 @@ BRANDS PAGE
 <img width="1450" height="722" alt="Brands Page" src="https://github.com/user-attachments/assets/772580ba-d53d-4f36-9bc2-7361a950c1a8" />
 
 DETAILS PAGE
-
-
+<img width="1570" height="720" alt="Details Page" src="https://github.com/user-attachments/assets/4be6d397-7e43-4b0c-b912-bf1248a45a59" />
 
 ## Key Metrics
 
